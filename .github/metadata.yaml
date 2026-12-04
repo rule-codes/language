@@ -1,0 +1,6 @@
+description: "The namespace of language: the root that packages about language, such as language-model, extend."
+topics:
+  - atoms
+  - language
+homepage: "https://rule.codes"
+layer: atoms
