@@ -3,4 +3,6 @@ topics:
   - atoms
   - language
 homepage: "https://rule.codes"
+readme:
+  family: E
 layer: atoms
